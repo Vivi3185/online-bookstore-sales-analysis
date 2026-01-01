@@ -51,7 +51,7 @@ An interactive dashboard was built to visualize:
 ---
 
 ## Dashboard Preview
-![Dashboard](Screenshots/dashboard.png)
+![Dashboard](Online-Bookstore-Sales-Analysis/Screenshots/dashboard.png)
 
 ---
 
@@ -65,3 +65,4 @@ An interactive dashboard was built to visualize:
 
 ## Conclusion
 This project demonstrates end-to-end data analysis using SQL for querying and Power BI for visualization, making it suitable for entry-level data analyst and BI roles.
+
