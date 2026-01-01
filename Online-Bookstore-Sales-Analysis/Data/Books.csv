@@ -1,0 +1,501 @@
+book_id,title,author,genre,published_year,price,stock
+1,Train to Pakistan,Khushwant Singh,Fiction,2022,1086.03,34
+2,Ghachar Ghochar,Vivek Shanbhag,Fiction,2008,700.11,11
+3,The God of Small Things,Arundhati Roy,Fiction,2010,917.64,26
+4,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2018,668.32,30
+5,Wings of Fire,A. P. J. Abdul Kalam,Biography,2016,431.41,36
+6,Midnight's Children,Salman Rushdie,Fiction,2023,922.45,34
+7,Digital India,Arvind Gupta,Technology,2019,1003.34,44
+8,The God of Small Things,Arundhati Roy,Fiction,2012,382.82,55
+9,You Can Win,Shiv Khera,Self-Help,2014,829.21,15
+10,Fundamentals of Data Science,Sanjeev Kumar,Education,2024,879.24,17
+11,Midnight's Children,Salman Rushdie,Fiction,2000,857.72,21
+12,Wings of Fire,A. P. J. Abdul Kalam,Biography,2018,1012.23,35
+13,Computer Networks,Behrouz Forouzan,Education,2012,678.94,71
+14,Ghachar Ghochar,Vivek Shanbhag,Fiction,2007,1091.37,33
+15,Malgudi Days,R. K. Narayan,Fiction,2021,859.69,11
+16,Cloud Computing Concepts,Rajkumar Buyya,Technology,2017,1068.95,35
+17,The White Tiger,Aravind Adiga,Fiction,2023,637.45,73
+18,Fundamentals of Data Science,Sanjeev Kumar,Education,2019,1018.71,40
+19,Digital India,Arvind Gupta,Technology,2018,619.48,28
+20,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2022,257.04,0
+21,Malgudi Days,R. K. Narayan,Fiction,2004,494.08,8
+22,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2017,394.05,25
+23,You Can Win,Shiv Khera,Self-Help,2006,533.99,25
+24,Digital India,Arvind Gupta,Technology,2017,561.01,50
+25,Digital India,Arvind Gupta,Technology,2003,443.48,79
+26,Computer Networks,Behrouz Forouzan,Education,2018,958.23,18
+27,Cloud Computing Concepts,Rajkumar Buyya,Technology,2003,513.5,1
+28,Cloud Computing Concepts,Rajkumar Buyya,Technology,2011,1144.68,0
+29,India After Gandhi,Ramachandra Guha,History,2003,327.95,46
+30,Introduction to Cyber Security,NASSCOM,Technology,2012,1056.96,66
+31,Cloud Computing Concepts,Rajkumar Buyya,Technology,2004,1119.42,25
+32,Ghachar Ghochar,Vivek Shanbhag,Fiction,2007,391.22,73
+33,Wings of Fire,A. P. J. Abdul Kalam,Biography,2005,1056.08,53
+34,Five Point Someone,Chetan Bhagat,Fiction,2014,632.26,4
+35,Midnight's Children,Salman Rushdie,Fiction,2014,1081.43,41
+36,Five Point Someone,Chetan Bhagat,Fiction,2000,310.83,2
+37,Fundamentals of Data Science,Sanjeev Kumar,Education,2010,527.83,30
+38,Malgudi Days,R. K. Narayan,Fiction,2006,833.2,11
+39,Malgudi Days,R. K. Narayan,Fiction,2002,870.25,53
+40,Cloud Computing Concepts,Rajkumar Buyya,Technology,2011,1124.52,30
+41,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2000,553.65,50
+42,Cloud Computing Concepts,Rajkumar Buyya,Technology,2011,345.23,75
+43,Cloud Computing Concepts,Rajkumar Buyya,Technology,2006,1051.09,44
+44,India After Gandhi,Ramachandra Guha,History,2015,1080.43,66
+45,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2004,1052.57,64
+46,Introduction to Cyber Security,NASSCOM,Technology,2014,470.22,2
+47,Digital India,Arvind Gupta,Technology,2001,440.92,1
+48,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2009,1100.44,0
+49,Computer Networks,Behrouz Forouzan,Education,2018,934.75,75
+50,Introduction to Cyber Security,NASSCOM,Technology,2009,1024.72,69
+51,Computer Networks,Behrouz Forouzan,Education,2016,796.77,52
+52,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2007,313.9,1
+53,I Too Had a Love Story,Ravinder Singh,Romance,2005,472.96,60
+54,Digital India,Arvind Gupta,Technology,2009,878.6,30
+55,Train to Pakistan,Khushwant Singh,Fiction,2010,674.58,67
+56,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2021,780.96,77
+57,You Can Win,Shiv Khera,Self-Help,2020,440.34,72
+58,You Can Win,Shiv Khera,Self-Help,2000,283.59,52
+59,Five Point Someone,Chetan Bhagat,Fiction,2008,917.45,16
+60,Digital India,Arvind Gupta,Technology,2007,485.31,21
+61,The Discovery of India,Jawaharlal Nehru,History,2001,708.85,2
+62,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2002,724.72,57
+63,Train to Pakistan,Khushwant Singh,Fiction,2019,510.24,14
+64,Cloud Computing Concepts,Rajkumar Buyya,Technology,2006,1169.01,23
+65,Computer Networks,Behrouz Forouzan,Education,2005,876.4,12
+66,The God of Small Things,Arundhati Roy,Fiction,2007,944.92,10
+67,Computer Networks,Behrouz Forouzan,Education,2003,505.17,74
+68,Train to Pakistan,Khushwant Singh,Fiction,2002,587.56,23
+69,Wings of Fire,A. P. J. Abdul Kalam,Biography,2014,320.78,65
+70,A Suitable Boy,Vikram Seth,Fiction,2005,1096.53,29
+71,You Can Win,Shiv Khera,Self-Help,2008,840.68,76
+72,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2011,925.48,17
+73,Midnight's Children,Salman Rushdie,Fiction,2012,1076.06,35
+74,A Suitable Boy,Vikram Seth,Fiction,2016,951.5,23
+75,Five Point Someone,Chetan Bhagat,Fiction,2024,398.62,78
+76,The White Tiger,Aravind Adiga,Fiction,2024,1095.33,18
+77,The God of Small Things,Arundhati Roy,Fiction,2006,537.24,30
+78,Train to Pakistan,Khushwant Singh,Fiction,2013,994.98,31
+79,Fundamentals of Data Science,Sanjeev Kumar,Education,2023,1112.51,17
+80,Train to Pakistan,Khushwant Singh,Fiction,2023,352.44,42
+81,Introduction to Cyber Security,NASSCOM,Technology,2006,408.11,61
+82,Malgudi Days,R. K. Narayan,Fiction,2016,717.11,62
+83,Computer Networks,Behrouz Forouzan,Education,2015,477.3,14
+84,Digital India,Arvind Gupta,Technology,2010,1048.69,6
+85,Train to Pakistan,Khushwant Singh,Fiction,2021,927.12,79
+86,Computer Networks,Behrouz Forouzan,Education,2000,264.78,55
+87,Five Point Someone,Chetan Bhagat,Fiction,2001,1071.85,48
+88,Computer Networks,Behrouz Forouzan,Education,2024,883.53,27
+89,Midnight's Children,Salman Rushdie,Fiction,2019,1188.1,32
+90,Five Point Someone,Chetan Bhagat,Fiction,2016,1125.47,27
+91,The White Tiger,Aravind Adiga,Fiction,2001,650.86,80
+92,Introduction to Cyber Security,NASSCOM,Technology,2015,435.46,19
+93,Ghachar Ghochar,Vivek Shanbhag,Fiction,2021,785.71,19
+94,Midnight's Children,Salman Rushdie,Fiction,2017,874.05,26
+95,Wings of Fire,A. P. J. Abdul Kalam,Biography,2021,818.07,78
+96,Wings of Fire,A. P. J. Abdul Kalam,Biography,2002,506.71,46
+97,Wings of Fire,A. P. J. Abdul Kalam,Biography,2010,418.26,30
+98,Midnight's Children,Salman Rushdie,Fiction,2005,977.06,44
+99,The God of Small Things,Arundhati Roy,Fiction,2000,326.75,64
+100,Five Point Someone,Chetan Bhagat,Fiction,2000,890.69,63
+101,The White Tiger,Aravind Adiga,Fiction,2003,943.45,4
+102,Malgudi Days,R. K. Narayan,Fiction,2003,342.71,8
+103,The Discovery of India,Jawaharlal Nehru,History,2013,725.87,7
+104,Cloud Computing Concepts,Rajkumar Buyya,Technology,2006,293.15,30
+105,Five Point Someone,Chetan Bhagat,Fiction,2008,356.48,74
+106,The Discovery of India,Jawaharlal Nehru,History,2013,607.72,76
+107,A Suitable Boy,Vikram Seth,Fiction,2001,1093.14,1
+108,I Too Had a Love Story,Ravinder Singh,Romance,2005,1149.89,6
+109,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2019,805.81,17
+110,Ghachar Ghochar,Vivek Shanbhag,Fiction,2005,1074.83,73
+111,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2015,1165.36,32
+112,A Suitable Boy,Vikram Seth,Fiction,2002,710.3,58
+113,Introduction to Cyber Security,NASSCOM,Technology,2007,710.82,80
+114,Train to Pakistan,Khushwant Singh,Fiction,2020,708.9,14
+115,I Too Had a Love Story,Ravinder Singh,Romance,2021,494.9,40
+116,Computer Networks,Behrouz Forouzan,Education,2019,1012.28,68
+117,Cloud Computing Concepts,Rajkumar Buyya,Technology,2022,1173.45,28
+118,You Can Win,Shiv Khera,Self-Help,2009,442.83,31
+119,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2022,991.15,42
+120,Midnight's Children,Salman Rushdie,Fiction,2003,825.87,21
+121,Malgudi Days,R. K. Narayan,Fiction,2016,1171.22,9
+122,Midnight's Children,Salman Rushdie,Fiction,2019,1090.81,43
+123,Wings of Fire,A. P. J. Abdul Kalam,Biography,2020,1142.87,58
+124,Malgudi Days,R. K. Narayan,Fiction,2020,777.5,46
+125,Midnight's Children,Salman Rushdie,Fiction,2021,789.17,29
+126,Malgudi Days,R. K. Narayan,Fiction,2007,824.39,46
+127,Ghachar Ghochar,Vivek Shanbhag,Fiction,2015,649.33,42
+128,I Too Had a Love Story,Ravinder Singh,Romance,2014,791.84,40
+129,Computer Networks,Behrouz Forouzan,Education,2007,681.04,79
+130,Fundamentals of Data Science,Sanjeev Kumar,Education,2017,474.29,8
+131,A Suitable Boy,Vikram Seth,Fiction,2024,718.17,70
+132,Introduction to Cyber Security,NASSCOM,Technology,2017,573.56,43
+133,The Discovery of India,Jawaharlal Nehru,History,2018,530.4,75
+134,Train to Pakistan,Khushwant Singh,Fiction,2004,337.24,40
+135,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2011,953.29,45
+136,Train to Pakistan,Khushwant Singh,Fiction,2004,1064.8,40
+137,Digital India,Arvind Gupta,Technology,2022,586.09,24
+138,Cloud Computing Concepts,Rajkumar Buyya,Technology,2016,1005.63,7
+139,The God of Small Things,Arundhati Roy,Fiction,2013,374.07,19
+140,The Discovery of India,Jawaharlal Nehru,History,2023,879.35,27
+141,The Discovery of India,Jawaharlal Nehru,History,2008,546.63,68
+142,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2020,292.27,65
+143,Fundamentals of Data Science,Sanjeev Kumar,Education,2019,1183.66,28
+144,The White Tiger,Aravind Adiga,Fiction,2019,530.21,46
+145,Midnight's Children,Salman Rushdie,Fiction,2004,681.88,29
+146,A Suitable Boy,Vikram Seth,Fiction,2000,609.95,7
+147,Five Point Someone,Chetan Bhagat,Fiction,2019,747.2,43
+148,Cloud Computing Concepts,Rajkumar Buyya,Technology,2019,786.14,17
+149,Digital India,Arvind Gupta,Technology,2022,401.96,13
+150,Introduction to Cyber Security,NASSCOM,Technology,2002,266.79,37
+151,Midnight's Children,Salman Rushdie,Fiction,2008,1025.61,7
+152,A Suitable Boy,Vikram Seth,Fiction,2008,600.13,25
+153,Malgudi Days,R. K. Narayan,Fiction,2004,471.61,61
+154,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2001,1182.38,33
+155,Train to Pakistan,Khushwant Singh,Fiction,2005,435.11,11
+156,India After Gandhi,Ramachandra Guha,History,2019,889.49,69
+157,Cloud Computing Concepts,Rajkumar Buyya,Technology,2022,914.84,35
+158,A Suitable Boy,Vikram Seth,Fiction,2007,533.96,79
+159,I Too Had a Love Story,Ravinder Singh,Romance,2020,563.42,39
+160,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2013,684.62,26
+161,Five Point Someone,Chetan Bhagat,Fiction,2012,889.91,36
+162,Train to Pakistan,Khushwant Singh,Fiction,2020,1189.99,15
+163,Cloud Computing Concepts,Rajkumar Buyya,Technology,2004,291.29,27
+164,Cloud Computing Concepts,Rajkumar Buyya,Technology,2012,1197.66,8
+165,I Too Had a Love Story,Ravinder Singh,Romance,2019,1190.63,19
+166,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2011,521.26,38
+167,A Suitable Boy,Vikram Seth,Fiction,2002,970.24,67
+168,Midnight's Children,Salman Rushdie,Fiction,2000,568.15,5
+169,Five Point Someone,Chetan Bhagat,Fiction,2000,1009.7,20
+170,Digital India,Arvind Gupta,Technology,2014,1115.37,69
+171,The Discovery of India,Jawaharlal Nehru,History,2004,554.22,37
+172,India After Gandhi,Ramachandra Guha,History,2019,1067.58,6
+173,Cloud Computing Concepts,Rajkumar Buyya,Technology,2020,728.4,61
+174,Cloud Computing Concepts,Rajkumar Buyya,Technology,2023,660.8,79
+175,You Can Win,Shiv Khera,Self-Help,2012,258.65,79
+176,India After Gandhi,Ramachandra Guha,History,2019,383.11,19
+177,You Can Win,Shiv Khera,Self-Help,2001,621.2,41
+178,Ghachar Ghochar,Vivek Shanbhag,Fiction,2016,959.47,39
+179,A Suitable Boy,Vikram Seth,Fiction,2024,1133.59,66
+180,The Discovery of India,Jawaharlal Nehru,History,2002,428.08,6
+181,Ghachar Ghochar,Vivek Shanbhag,Fiction,2023,1050.49,27
+182,Malgudi Days,R. K. Narayan,Fiction,2005,463.4,25
+183,Digital India,Arvind Gupta,Technology,2004,534.81,56
+184,Introduction to Cyber Security,NASSCOM,Technology,2020,924.95,68
+185,The God of Small Things,Arundhati Roy,Fiction,2019,425.83,62
+186,Introduction to Cyber Security,NASSCOM,Technology,2009,825.49,54
+187,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2009,494.46,6
+188,Ghachar Ghochar,Vivek Shanbhag,Fiction,2008,1116.68,1
+189,Computer Networks,Behrouz Forouzan,Education,2016,1026.3,7
+190,You Can Win,Shiv Khera,Self-Help,2015,1111.67,28
+191,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2001,920.54,58
+192,A Suitable Boy,Vikram Seth,Fiction,2016,1128.1,61
+193,Digital India,Arvind Gupta,Technology,2024,1151.67,18
+194,Train to Pakistan,Khushwant Singh,Fiction,2007,395.23,7
+195,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2003,596.36,69
+196,The White Tiger,Aravind Adiga,Fiction,2010,802.1,63
+197,The God of Small Things,Arundhati Roy,Fiction,2023,945.1,9
+198,India After Gandhi,Ramachandra Guha,History,2001,311.44,31
+199,I Too Had a Love Story,Ravinder Singh,Romance,2014,971.37,48
+200,Five Point Someone,Chetan Bhagat,Fiction,2019,526.99,8
+201,Computer Networks,Behrouz Forouzan,Education,2014,1087.72,52
+202,Wings of Fire,A. P. J. Abdul Kalam,Biography,2018,948.59,58
+203,Five Point Someone,Chetan Bhagat,Fiction,2005,582.07,65
+204,Train to Pakistan,Khushwant Singh,Fiction,2020,837.57,69
+205,Five Point Someone,Chetan Bhagat,Fiction,2003,771.25,36
+206,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2009,641.25,66
+207,Wings of Fire,A. P. J. Abdul Kalam,Biography,2012,875.19,56
+208,The God of Small Things,Arundhati Roy,Fiction,2023,1039.97,59
+209,Digital India,Arvind Gupta,Technology,2016,1163.03,75
+210,Five Point Someone,Chetan Bhagat,Fiction,2005,407.43,3
+211,Fundamentals of Data Science,Sanjeev Kumar,Education,2024,735.05,80
+212,Midnight's Children,Salman Rushdie,Fiction,2016,285.31,35
+213,India After Gandhi,Ramachandra Guha,History,2005,316.08,26
+214,Fundamentals of Data Science,Sanjeev Kumar,Education,2003,860.55,14
+215,I Too Had a Love Story,Ravinder Singh,Romance,2020,498.36,32
+216,Computer Networks,Behrouz Forouzan,Education,2020,654.1,33
+217,Introduction to Cyber Security,NASSCOM,Technology,2000,291.67,73
+218,Wings of Fire,A. P. J. Abdul Kalam,Biography,2014,879.04,48
+219,Wings of Fire,A. P. J. Abdul Kalam,Biography,2016,1153.66,41
+220,Train to Pakistan,Khushwant Singh,Fiction,2022,993.01,44
+221,Midnight's Children,Salman Rushdie,Fiction,2020,380.99,71
+222,Ghachar Ghochar,Vivek Shanbhag,Fiction,2024,337.69,32
+223,Fundamentals of Data Science,Sanjeev Kumar,Education,2019,544.55,15
+224,Five Point Someone,Chetan Bhagat,Fiction,2008,521.75,17
+225,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2016,587.98,7
+226,The Discovery of India,Jawaharlal Nehru,History,2019,1199.84,31
+227,Cloud Computing Concepts,Rajkumar Buyya,Technology,2023,462.1,56
+228,Introduction to Cyber Security,NASSCOM,Technology,2009,915.51,42
+229,Malgudi Days,R. K. Narayan,Fiction,2002,350.91,24
+230,The God of Small Things,Arundhati Roy,Fiction,2014,359.01,38
+231,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2017,419.09,21
+232,The Discovery of India,Jawaharlal Nehru,History,2007,813.91,41
+233,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2001,1180.48,52
+234,Cloud Computing Concepts,Rajkumar Buyya,Technology,2004,971.09,54
+235,Wings of Fire,A. P. J. Abdul Kalam,Biography,2000,801.52,22
+236,Midnight's Children,Salman Rushdie,Fiction,2012,262.99,67
+237,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2018,1111.86,15
+238,Fundamentals of Data Science,Sanjeev Kumar,Education,2010,529.46,34
+239,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2023,877.01,47
+240,Introduction to Cyber Security,NASSCOM,Technology,2004,484.25,44
+241,India After Gandhi,Ramachandra Guha,History,2020,517.97,57
+242,Fundamentals of Data Science,Sanjeev Kumar,Education,2015,909.16,3
+243,India After Gandhi,Ramachandra Guha,History,2019,821.52,19
+244,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2014,939.73,41
+245,India After Gandhi,Ramachandra Guha,History,2024,1188.59,29
+246,Midnight's Children,Salman Rushdie,Fiction,2001,504.47,52
+247,Malgudi Days,R. K. Narayan,Fiction,2017,344.13,27
+248,Computer Networks,Behrouz Forouzan,Education,2017,676.05,74
+249,Malgudi Days,R. K. Narayan,Fiction,2013,595.2,34
+250,Train to Pakistan,Khushwant Singh,Fiction,2000,1164.09,58
+251,The God of Small Things,Arundhati Roy,Fiction,2023,600.19,10
+252,Five Point Someone,Chetan Bhagat,Fiction,2017,681.12,2
+253,Fundamentals of Data Science,Sanjeev Kumar,Education,2022,367.2,47
+254,The God of Small Things,Arundhati Roy,Fiction,2006,1008.72,47
+255,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2002,1080.41,35
+256,The White Tiger,Aravind Adiga,Fiction,2019,816.67,7
+257,Train to Pakistan,Khushwant Singh,Fiction,2004,1121.74,6
+258,Train to Pakistan,Khushwant Singh,Fiction,2001,562.89,64
+259,I Too Had a Love Story,Ravinder Singh,Romance,2021,285.55,69
+260,Computer Networks,Behrouz Forouzan,Education,2012,601.57,34
+261,Fundamentals of Data Science,Sanjeev Kumar,Education,2018,1150.81,74
+262,The Discovery of India,Jawaharlal Nehru,History,2017,393.69,11
+263,I Too Had a Love Story,Ravinder Singh,Romance,2023,676.9,61
+264,Malgudi Days,R. K. Narayan,Fiction,2008,617.82,78
+265,A Suitable Boy,Vikram Seth,Fiction,2014,988.23,74
+266,Wings of Fire,A. P. J. Abdul Kalam,Biography,2002,514.11,4
+267,You Can Win,Shiv Khera,Self-Help,2010,815.57,16
+268,I Too Had a Love Story,Ravinder Singh,Romance,2010,432.7,2
+269,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2009,1068.15,58
+270,Ghachar Ghochar,Vivek Shanbhag,Fiction,2021,1080.77,12
+271,Train to Pakistan,Khushwant Singh,Fiction,2009,865.32,3
+272,Five Point Someone,Chetan Bhagat,Fiction,2019,422.08,24
+273,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2022,1074.28,9
+274,Malgudi Days,R. K. Narayan,Fiction,2020,366.55,46
+275,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2007,498.41,45
+276,India After Gandhi,Ramachandra Guha,History,2002,1174.73,22
+277,Five Point Someone,Chetan Bhagat,Fiction,2022,1000.94,70
+278,The White Tiger,Aravind Adiga,Fiction,2014,892.29,37
+279,Train to Pakistan,Khushwant Singh,Fiction,2000,894.4,34
+280,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2011,492.99,51
+281,Midnight's Children,Salman Rushdie,Fiction,2015,447.83,36
+282,A Suitable Boy,Vikram Seth,Fiction,2016,910.05,69
+283,Ghachar Ghochar,Vivek Shanbhag,Fiction,2014,777.48,79
+284,Digital India,Arvind Gupta,Technology,2020,1195.19,7
+285,Midnight's Children,Salman Rushdie,Fiction,2021,1016.24,25
+286,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2015,655.61,49
+287,The Discovery of India,Jawaharlal Nehru,History,2004,325.15,30
+288,Malgudi Days,R. K. Narayan,Fiction,2009,1137.13,2
+289,Five Point Someone,Chetan Bhagat,Fiction,2013,389.46,32
+290,India After Gandhi,Ramachandra Guha,History,2013,848.8,26
+291,Introduction to Cyber Security,NASSCOM,Technology,2024,827.99,35
+292,Malgudi Days,R. K. Narayan,Fiction,2015,788.53,64
+293,India After Gandhi,Ramachandra Guha,History,2016,647.66,64
+294,India After Gandhi,Ramachandra Guha,History,2002,264.05,26
+295,The Discovery of India,Jawaharlal Nehru,History,2012,1156.82,65
+296,Train to Pakistan,Khushwant Singh,Fiction,2008,800.22,79
+297,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2000,1194.41,58
+298,Computer Networks,Behrouz Forouzan,Education,2014,955.31,36
+299,Fundamentals of Data Science,Sanjeev Kumar,Education,2024,301.8,42
+300,A Suitable Boy,Vikram Seth,Fiction,2009,360.84,31
+301,Fundamentals of Data Science,Sanjeev Kumar,Education,2013,579.06,45
+302,The Discovery of India,Jawaharlal Nehru,History,2024,898.34,66
+303,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2012,500.03,60
+304,Cloud Computing Concepts,Rajkumar Buyya,Technology,2002,764.85,79
+305,Malgudi Days,R. K. Narayan,Fiction,2017,525.89,19
+306,Digital India,Arvind Gupta,Technology,2011,481.38,30
+307,You Can Win,Shiv Khera,Self-Help,2001,623.19,76
+308,You Can Win,Shiv Khera,Self-Help,2015,484.93,14
+309,Five Point Someone,Chetan Bhagat,Fiction,2021,1124.75,25
+310,India After Gandhi,Ramachandra Guha,History,2013,897.25,28
+311,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2020,748.21,14
+312,Introduction to Cyber Security,NASSCOM,Technology,2017,517.49,39
+313,Computer Networks,Behrouz Forouzan,Education,2017,560.67,31
+314,Wings of Fire,A. P. J. Abdul Kalam,Biography,2016,286.58,28
+315,India After Gandhi,Ramachandra Guha,History,2016,1136.22,3
+316,I Too Had a Love Story,Ravinder Singh,Romance,2008,810.78,10
+317,The White Tiger,Aravind Adiga,Fiction,2014,356.41,20
+318,The Discovery of India,Jawaharlal Nehru,History,2016,859.03,30
+319,Cloud Computing Concepts,Rajkumar Buyya,Technology,2010,701.98,5
+320,You Can Win,Shiv Khera,Self-Help,2013,821.05,27
+321,The Discovery of India,Jawaharlal Nehru,History,2022,359.88,48
+322,Fundamentals of Data Science,Sanjeev Kumar,Education,2018,257.33,41
+323,The Discovery of India,Jawaharlal Nehru,History,2004,996.75,39
+324,Cloud Computing Concepts,Rajkumar Buyya,Technology,2018,435.38,10
+325,Five Point Someone,Chetan Bhagat,Fiction,2013,283.05,8
+326,Fundamentals of Data Science,Sanjeev Kumar,Education,2015,1151.79,17
+327,Fundamentals of Data Science,Sanjeev Kumar,Education,2004,575.58,73
+328,Midnight's Children,Salman Rushdie,Fiction,2011,740.73,14
+329,Introduction to Cyber Security,NASSCOM,Technology,2001,612.68,9
+330,Digital India,Arvind Gupta,Technology,2020,788.15,39
+331,The God of Small Things,Arundhati Roy,Fiction,2001,949.09,75
+332,Introduction to Cyber Security,NASSCOM,Technology,2015,852.87,22
+333,Digital India,Arvind Gupta,Technology,2015,614.62,27
+334,Midnight's Children,Salman Rushdie,Fiction,2011,1031.0,30
+335,You Can Win,Shiv Khera,Self-Help,2020,563.87,44
+336,A Suitable Boy,Vikram Seth,Fiction,2006,1156.53,33
+337,Fundamentals of Data Science,Sanjeev Kumar,Education,2010,612.6,53
+338,The God of Small Things,Arundhati Roy,Fiction,2015,454.29,77
+339,Malgudi Days,R. K. Narayan,Fiction,2010,503.18,65
+340,Fundamentals of Data Science,Sanjeev Kumar,Education,2010,349.59,71
+341,The God of Small Things,Arundhati Roy,Fiction,2003,1095.73,31
+342,Cloud Computing Concepts,Rajkumar Buyya,Technology,2017,1058.17,35
+343,You Can Win,Shiv Khera,Self-Help,2002,1001.65,36
+344,Wings of Fire,A. P. J. Abdul Kalam,Biography,2020,934.67,75
+345,Digital India,Arvind Gupta,Technology,2002,299.28,72
+346,Fundamentals of Data Science,Sanjeev Kumar,Education,2002,716.96,50
+347,I Too Had a Love Story,Ravinder Singh,Romance,2013,316.87,21
+348,Train to Pakistan,Khushwant Singh,Fiction,2019,749.14,80
+349,Ghachar Ghochar,Vivek Shanbhag,Fiction,2005,1010.01,36
+350,Digital India,Arvind Gupta,Technology,2012,985.28,66
+351,Fundamentals of Data Science,Sanjeev Kumar,Education,2006,1008.4,11
+352,The God of Small Things,Arundhati Roy,Fiction,2017,639.73,33
+353,You Can Win,Shiv Khera,Self-Help,2012,821.71,11
+354,Malgudi Days,R. K. Narayan,Fiction,2001,1193.98,80
+355,Computer Networks,Behrouz Forouzan,Education,2013,1146.72,65
+356,The God of Small Things,Arundhati Roy,Fiction,2007,716.1,55
+357,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2007,750.85,46
+358,Train to Pakistan,Khushwant Singh,Fiction,2019,558.64,71
+359,I Too Had a Love Story,Ravinder Singh,Romance,2011,712.03,71
+360,Digital India,Arvind Gupta,Technology,2017,620.87,56
+361,A Suitable Boy,Vikram Seth,Fiction,2019,658.6,71
+362,Malgudi Days,R. K. Narayan,Fiction,2012,606.31,68
+363,The God of Small Things,Arundhati Roy,Fiction,2010,770.3,1
+364,Fundamentals of Data Science,Sanjeev Kumar,Education,2008,361.95,18
+365,Cloud Computing Concepts,Rajkumar Buyya,Technology,2009,1171.09,80
+366,Wings of Fire,A. P. J. Abdul Kalam,Biography,2012,702.88,62
+367,You Can Win,Shiv Khera,Self-Help,2003,329.66,54
+368,The White Tiger,Aravind Adiga,Fiction,2013,659.98,0
+369,Wings of Fire,A. P. J. Abdul Kalam,Biography,2001,1125.19,29
+370,Wings of Fire,A. P. J. Abdul Kalam,Biography,2023,726.58,7
+371,Wings of Fire,A. P. J. Abdul Kalam,Biography,2012,575.7,15
+372,You Can Win,Shiv Khera,Self-Help,2005,442.68,17
+373,Wings of Fire,A. P. J. Abdul Kalam,Biography,2008,538.23,24
+374,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2023,362.84,33
+375,The God of Small Things,Arundhati Roy,Fiction,2014,266.5,52
+376,Fundamentals of Data Science,Sanjeev Kumar,Education,2019,1006.52,13
+377,Wings of Fire,A. P. J. Abdul Kalam,Biography,2015,645.02,47
+378,Five Point Someone,Chetan Bhagat,Fiction,2023,883.41,31
+379,I Too Had a Love Story,Ravinder Singh,Romance,2013,797.41,7
+380,The God of Small Things,Arundhati Roy,Fiction,2008,606.74,0
+381,The White Tiger,Aravind Adiga,Fiction,2009,286.24,6
+382,I Too Had a Love Story,Ravinder Singh,Romance,2007,887.1,34
+383,You Can Win,Shiv Khera,Self-Help,2007,958.33,35
+384,You Can Win,Shiv Khera,Self-Help,2015,992.21,25
+385,A Suitable Boy,Vikram Seth,Fiction,2007,265.51,32
+386,Ghachar Ghochar,Vivek Shanbhag,Fiction,2010,757.31,73
+387,Midnight's Children,Salman Rushdie,Fiction,2011,505.08,39
+388,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2004,543.94,71
+389,Malgudi Days,R. K. Narayan,Fiction,2020,294.05,47
+390,Cloud Computing Concepts,Rajkumar Buyya,Technology,2005,1184.69,71
+391,The White Tiger,Aravind Adiga,Fiction,2016,594.94,32
+392,Wings of Fire,A. P. J. Abdul Kalam,Biography,2010,474.0,36
+393,You Can Win,Shiv Khera,Self-Help,2016,572.99,25
+394,India After Gandhi,Ramachandra Guha,History,2024,617.76,49
+395,Cloud Computing Concepts,Rajkumar Buyya,Technology,2004,314.77,20
+396,Fundamentals of Data Science,Sanjeev Kumar,Education,2007,427.46,7
+397,Ghachar Ghochar,Vivek Shanbhag,Fiction,2007,541.57,3
+398,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2009,1178.5,62
+399,India After Gandhi,Ramachandra Guha,History,2016,599.25,35
+400,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2023,846.34,57
+401,The Discovery of India,Jawaharlal Nehru,History,2016,561.79,22
+402,The White Tiger,Aravind Adiga,Fiction,2012,741.1,25
+403,Fundamentals of Data Science,Sanjeev Kumar,Education,2022,1058.9,1
+404,The Discovery of India,Jawaharlal Nehru,History,2017,283.88,37
+405,Malgudi Days,R. K. Narayan,Fiction,2011,569.29,22
+406,You Can Win,Shiv Khera,Self-Help,2014,464.13,57
+407,Five Point Someone,Chetan Bhagat,Fiction,2017,910.05,46
+408,India After Gandhi,Ramachandra Guha,History,2009,803.23,48
+409,Midnight's Children,Salman Rushdie,Fiction,2021,899.45,40
+410,Malgudi Days,R. K. Narayan,Fiction,2024,407.72,30
+411,Wings of Fire,A. P. J. Abdul Kalam,Biography,2015,420.18,0
+412,Midnight's Children,Salman Rushdie,Fiction,2013,342.23,33
+413,I Too Had a Love Story,Ravinder Singh,Romance,2022,902.81,3
+414,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2003,365.68,17
+415,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2015,659.98,6
+416,The Discovery of India,Jawaharlal Nehru,History,2012,956.68,40
+417,Five Point Someone,Chetan Bhagat,Fiction,2004,289.31,64
+418,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2012,618.52,45
+419,Fundamentals of Data Science,Sanjeev Kumar,Education,2011,900.46,34
+420,The Discovery of India,Jawaharlal Nehru,History,2016,1103.15,56
+421,The God of Small Things,Arundhati Roy,Fiction,2005,726.03,78
+422,Five Point Someone,Chetan Bhagat,Fiction,2003,446.41,66
+423,The White Tiger,Aravind Adiga,Fiction,2018,277.56,47
+424,The White Tiger,Aravind Adiga,Fiction,2005,1068.75,9
+425,Ghachar Ghochar,Vivek Shanbhag,Fiction,2015,883.58,27
+426,The Discovery of India,Jawaharlal Nehru,History,2021,746.87,58
+427,The White Tiger,Aravind Adiga,Fiction,2011,948.77,53
+428,The Discovery of India,Jawaharlal Nehru,History,2005,865.87,34
+429,Train to Pakistan,Khushwant Singh,Fiction,2000,1108.18,70
+430,Introduction to Cyber Security,NASSCOM,Technology,2010,951.39,53
+431,Malgudi Days,R. K. Narayan,Fiction,2012,1119.16,12
+432,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2020,294.76,2
+433,Cloud Computing Concepts,Rajkumar Buyya,Technology,2022,284.66,56
+434,You Can Win,Shiv Khera,Self-Help,2003,1051.93,79
+435,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2019,1027.52,64
+436,The God of Small Things,Arundhati Roy,Fiction,2003,623.02,69
+437,Midnight's Children,Salman Rushdie,Fiction,2006,859.35,67
+438,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2021,781.55,29
+439,Wings of Fire,A. P. J. Abdul Kalam,Biography,2008,406.46,53
+440,I Too Had a Love Story,Ravinder Singh,Romance,2012,308.51,43
+441,The Discovery of India,Jawaharlal Nehru,History,2023,406.17,74
+442,A Suitable Boy,Vikram Seth,Fiction,2020,407.08,8
+443,The White Tiger,Aravind Adiga,Fiction,2005,324.93,6
+444,A Suitable Boy,Vikram Seth,Fiction,2008,893.09,48
+445,Computer Networks,Behrouz Forouzan,Education,2003,579.33,9
+446,Cloud Computing Concepts,Rajkumar Buyya,Technology,2009,1078.89,3
+447,Midnight's Children,Salman Rushdie,Fiction,2001,364.1,31
+448,Computer Networks,Behrouz Forouzan,Education,2016,1013.64,39
+449,The God of Small Things,Arundhati Roy,Fiction,2010,838.4,51
+450,Five Point Someone,Chetan Bhagat,Fiction,2023,303.98,77
+451,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2016,270.48,66
+452,Digital India,Arvind Gupta,Technology,2012,855.95,32
+453,Digital India,Arvind Gupta,Technology,2016,1104.78,4
+454,Computer Networks,Behrouz Forouzan,Education,2021,1007.46,16
+455,Midnight's Children,Salman Rushdie,Fiction,2002,1173.6,65
+456,The White Tiger,Aravind Adiga,Fiction,2021,795.49,57
+457,Malgudi Days,R. K. Narayan,Fiction,2008,791.31,28
+458,Digital India,Arvind Gupta,Technology,2002,698.95,19
+459,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2000,455.76,6
+460,India After Gandhi,Ramachandra Guha,History,2004,537.07,72
+461,The God of Small Things,Arundhati Roy,Fiction,2011,333.94,47
+462,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2014,658.13,33
+463,The God of Small Things,Arundhati Roy,Fiction,2007,628.9,46
+464,Malgudi Days,R. K. Narayan,Fiction,2011,337.55,34
+465,I Too Had a Love Story,Ravinder Singh,Romance,2002,1097.85,13
+466,The White Tiger,Aravind Adiga,Fiction,2014,668.57,11
+467,You Can Win,Shiv Khera,Self-Help,2017,689.78,34
+468,Cloud Computing Concepts,Rajkumar Buyya,Technology,2002,582.8,37
+469,Digital India,Arvind Gupta,Technology,2001,770.46,65
+470,The White Tiger,Aravind Adiga,Fiction,2019,586.73,23
+471,Introduction to Cyber Security,NASSCOM,Technology,2009,534.71,5
+472,India After Gandhi,Ramachandra Guha,History,2004,661.0,0
+473,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2002,470.19,18
+474,Wings of Fire,A. P. J. Abdul Kalam,Biography,2003,921.25,35
+475,The Discovery of India,Jawaharlal Nehru,History,2017,534.44,19
+476,Malgudi Days,R. K. Narayan,Fiction,2015,1180.64,5
+477,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2019,491.24,40
+478,Ghachar Ghochar,Vivek Shanbhag,Fiction,2004,413.77,15
+479,The White Tiger,Aravind Adiga,Fiction,2017,1035.34,11
+480,I Too Had a Love Story,Ravinder Singh,Romance,2019,476.82,79
+481,Introduction to Cyber Security,NASSCOM,Technology,2011,851.18,15
+482,The Monk Who Sold His Ferrari,Robin Sharma,Self-Help,2012,1162.95,24
+483,I Too Had a Love Story,Ravinder Singh,Romance,2015,1141.44,5
+484,The White Tiger,Aravind Adiga,Fiction,2012,978.53,63
+485,Ignited Minds,A. P. J. Abdul Kalam,Motivational,2008,799.93,10
+486,India After Gandhi,Ramachandra Guha,History,2001,820.75,79
+487,Wings of Fire,A. P. J. Abdul Kalam,Biography,2004,615.24,67
+488,Computer Networks,Behrouz Forouzan,Education,2019,772.97,3
+489,A Suitable Boy,Vikram Seth,Fiction,2011,291.89,10
+490,Ghachar Ghochar,Vivek Shanbhag,Fiction,2017,517.53,59
+491,A Suitable Boy,Vikram Seth,Fiction,2006,448.88,6
+492,You Can Win,Shiv Khera,Self-Help,2010,428.91,39
+493,The White Tiger,Aravind Adiga,Fiction,2024,1059.66,54
+494,The Discovery of India,Jawaharlal Nehru,History,2019,975.37,41
+495,India After Gandhi,Ramachandra Guha,History,2021,750.2,51
+496,Five Point Someone,Chetan Bhagat,Fiction,2021,292.3,25
+497,Fundamentals of Data Science,Sanjeev Kumar,Education,2008,416.71,54
+498,Digital India,Arvind Gupta,Technology,2019,272.45,7
+499,Computer Networks,Behrouz Forouzan,Education,2000,797.22,70
+500,Introduction to Cyber Security,NASSCOM,Technology,2004,272.09,46
