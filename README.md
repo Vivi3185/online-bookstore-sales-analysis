@@ -1,52 +1,57 @@
-# Online Bookstore Sales Analysis (SQL, Power BI)
+# Online Bookstore Sales Analysis (SQL + Power BI)
 
 ## Project Overview
-This project analyzes sales data from an online bookstore using SQL and Power BI.  
-The goal is to extract meaningful business insights related to sales performance, customer behavior, and inventory management.
+This project analyzes a structured sample dataset representing an online bookstore using PostgreSQL for SQL analysis and Power BI for data visualization.
+The objective is to answer common business questions related to sales performance, customer behavior, and inventory management using SQL, and then visualize the insights through an interactive dashboard.
 
 ---
 
 ## Tools & Technologies
-- SQL (PostgreSQL)
+- PostgreSQL (SQL)
 - Power BI
 - CSV datasets
 
 ---
 
 ## Database Schema
-- **Books**: Book details, pricing, genre, and stock
-- **Customers**: Customer information
-- **Orders**: Transaction-level sales data
+The database consists of three tables:
+
+- **Books**: Book details including title, genre, price, and stock
+- **Customers**: Customer profile information
+- **Orders**: Transaction-level order and sales data
+
+(Relationships: Customers → Orders ← Books)
 
 ---
 
 ## SQL Analysis
-The following business questions were answered using SQL:
+The following business questions were answered using SQL queries:
+
 - Total revenue generated
 - Total books sold
-- Revenue by book
-- Repeat customers
-- Top customer by spending
+- Revenue by individual book
+- Customers with repeat purchases
+- Top customer by total spending
 - Low-stock books
-- Orders by date range
+- Orders within a specific date range
 
-SQL concepts used:
+### SQL Concepts Used
 - JOINs
 - GROUP BY
 - HAVING
 - Aggregate functions
-- Date filtering
+- Date-based filtering
 
 ---
 
 ## Power BI Dashboard
-An interactive dashboard was built to visualize:
+An interactive Power BI dashboard was created to visualize:
+
 - Sales trends over time
-- Top-selling books
-- Customer spending patterns
-- Repeat customers
+- Top-selling books by revenue
+- Customer spending and repeat customers
 - Low-stock alerts
-- Inventory distribution by genre
+- Current inventory distribution by genre
 
 ---
 
@@ -56,13 +61,21 @@ An interactive dashboard was built to visualize:
 ---
 
 ## Key Insights
-- A small number of books contribute significantly to total revenue
-- Repeat customers play a major role in overall sales
-- Certain genres require frequent restocking due to low inventory
-- Sales show clear trends over time
+- A small number of books contribute a large portion of total revenue
+- Repeat customers generate significant sales value
+- Certain genres show consistently low inventory levels, indicating frequent restocking needs
+- Sales patterns vary clearly over time
 
 ---
 
-## Conclusion
-This project demonstrates end-to-end data analysis using SQL for querying and Power BI for visualization, making it suitable for entry-level data analyst and BI roles.
+## Project Scope
+This is a portfolio project created for learning and practice purposes using a sample dataset that simulates real-world bookstore operations.
+
+
+
+
+
+
+
+
 
